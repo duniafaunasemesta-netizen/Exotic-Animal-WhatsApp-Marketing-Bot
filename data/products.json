@@ -1,20 +1,20 @@
 [
   {
     "id": 1,
-    "name": "Leopard Gecko",
+    "name": "Leopard Gecko Sumglow",
     "category": "Reptile",
-    "price": 850000,
+    "price": 500000,
     "stock": 5,
-    "description": "Leopard gecko sehat dan aktif.",
+    "description": "Leopard gecko Jinak",
     "available": true
   },
   {
     "id": 2,
-    "name": "Bearded Dragon",
-    "category": "Reptile",
+    "name": "Bearded Dragon Red Hypo",
+    "category": "Lizard",
     "price": 2500000,
     "stock": 2,
-    "description": "Bearded dragon captive bred.",
+    "description": "Bearded Dragon Jinak.",
     "available": true
   },
   {
@@ -23,16 +23,16 @@
     "category": "Gecko",
     "price": 1200000,
     "stock": 3,
-    "description": "African fat tailed gecko.",
+    "description": "African fat tailed gecko Jinak.",
     "available": true
   },
   {
     "id": 4,
-    "name": "Corn Snake",
+    "name": "Corn Snake Snow",
     "category": "Snake",
     "price": 1800000,
     "stock": 0,
-    "description": "Corn snake captive bred.",
+    "description": "Corn snake Jinak.",
     "available": false
   }
 ]

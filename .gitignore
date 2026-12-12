@@ -1,0 +1,8 @@
+.env
+.env.local
+customers.db
+build/
+cmake-build-*/
+*.exe
+*.obj
+*.pdb

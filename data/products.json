@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "name": "Leopard Gecko",
+    "category": "Reptile",
+    "price": 850000,
+    "stock": 5,
+    "description": "Leopard gecko sehat dan aktif.",
+    "available": true
+  },
+  {
+    "id": 2,
+    "name": "Bearded Dragon",
+    "category": "Reptile",
+    "price": 2500000,
+    "stock": 2,
+    "description": "Bearded dragon captive bred.",
+    "available": true
+  },
+  {
+    "id": 3,
+    "name": "African Fat Tailed Gecko",
+    "category": "Gecko",
+    "price": 1200000,
+    "stock": 3,
+    "description": "African fat tailed gecko.",
+    "available": true
+  },
+  {
+    "id": 4,
+    "name": "Corn Snake",
+    "category": "Snake",
+    "price": 1800000,
+    "stock": 0,
+    "description": "Corn snake captive bred.",
+    "available": false
+  }
+]

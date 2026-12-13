@@ -243,7 +243,7 @@ string createMarketingMessage(const string& customerMessage) {
     vector<Product> found = searchProducts(customerMessage);
 
     string message =
-        "Halo! Selamat datang di " + BUSINESS_NAME + "!\n\n"
+        "Halo! Selamat datang di " + INDOEXOTIC_ANIMALS + "!\n\n"
         "Terima kasih sudah menghubungi kami. "
         "Saat ini Customer Service sedang di luar jam operasional.\n\n"
         "Sambil menunggu admin kami aktif kembali, "
@@ -279,8 +279,8 @@ string createMarketingMessage(const string& customerMessage) {
         "Ingin mengetahui detail salah satu produk?\n"
         "Balas dengan nama hewan yang Anda minati.\n\n"
         "Admin kami akan membantu Anda pada jam kerja:\n"
-        "Senin-Sabtu: 08.00-17.00 WIB\n"
-        "Minggu: Libur.\n\n"
+        "Senin-Jumat: 11.00-20.00 \n"
+        "Sabtu-Minggu: 13.00-22.00.\n\n"
         "Terima kasih telah menghubungi kami!";
 
     return message;
